@@ -1,0 +1,223 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Online Basketball Scoreboard with Shot Clock</title>
+<meta name="description" content="Free online basketball scoreboard: score with +1/+2/+3, team fouls and bonus, quarters, a game clock, a 24/14 shot clock and a buzzer, in your browser.">
+<link rel="canonical" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html">
+<meta name="apple-itunes-app" content="app-id=6847015451">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Online Basketball Scoreboard with Shot Clock">
+<meta property="og:description" content="Free online basketball scoreboard: score with +1/+2/+3, team fouls and bonus, quarters, a game clock, a 24/14 shot clock and a buzzer, in your browser.">
+<meta property="og:url" content="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><meta property="og:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Online Basketball Scoreboard with Shot Clock">
+<meta name="twitter:description" content="Free online basketball scoreboard: score with +1/+2/+3, team fouls and bonus, quarters, a game clock, a 24/14 shot clock and a buzzer, in your browser."><meta name="twitter:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Online Basketball Scoreboard",
+ "url": "https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html",
+ "description": "Free online basketball scoreboard: score with +1/+2/+3, team fouls and bonus, quarters, a game clock, a 24/14 shot clock and a buzzer, in your browser.",
+ "applicationCategory": "SportsApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript. The buzzer uses the Web Audio API.",
+ "isAccessibleForFree": true,
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "When is a team in the bonus?", "acceptedAnswer": {"@type": "Answer", "text": "By default, once the other team has 5 team fouls in the period, the same as the Buzzerline app. BONUS shows under the team that shoots free throws. Leagues differ, so you can change the number in Settings."}},
+  {"@type": "Question", "name": "Why does the shot clock show a dash?", "acceptedAnswer": {"@type": "Answer", "text": "When the game clock has less time left than the shot clock, the shot clock is turned off, because the period will end before it can run out. It is also off if you turn it off in Settings."}},
+  {"@type": "Question", "name": "Can I change the quarter length?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Settings sets the period length from 1 to 20 minutes, quarters or halves, the overtime length, the shot clock (24, 30 or 35 with a 14 or 20 reset) and the fouls for the bonus."}},
+  {"@type": "Question", "name": "Is the game saved if I reload the page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The game is saved in this browser, and the clocks are computed from when they started, so a running clock is still right after a reload."}},
+  {"@type": "Question", "name": "Why don't I hear the buzzer on my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Turn the volume up and check the silent switch: on iPhone, web audio can be muted by it. Tap any button once first, because browsers only allow sound after a tap."}}
+ ]
+}
+</script>
+</head><body><main>
+<nav><a href="./">Buzzerline</a><a href="online-basketball-scoreboard.html">Online scoreboard</a><a href="how-to-keep-score-basketball.html">Keep score</a><a href="basketball-shot-clock-rules.html">Shot clock</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Online basketball scoreboard</h1>
+<p>Score, fouls, quarter, game clock and shot clock on one screen, with a buzzer. Put it on a laptop or tablet facing the court, or run it from your phone.</p>
+
+<section class="sb" id="sb" aria-label="Basketball scoreboard">
+<div class="clocks">
+<div style="flex:2"><button type="button" class="gclock" id="gc" aria-label="Game clock. Tap to start or stop">10:00</button><span class="lab" style="text-align:center">Game clock · tap or Space</span></div>
+<div class="sclock" id="sc" role="timer" aria-label="Shot clock">24<span class="lab">Shot</span></div>
+</div>
+<div class="ctl"><button type="button" class="pri" id="ss">Start</button><button type="button" id="r24">Shot 24</button><button type="button" id="r14">Shot 14</button><button type="button" id="horn">Horn</button></div>
+<div class="teams">
+<div class="team"><label class="lab" for="n0">Team 1 name</label><input id="n0" value="Home" maxlength="16" autocomplete="off"><div class="pts" id="p0" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="Add points"><button type="button" data-t="0" data-n="1">+1</button><button type="button" data-t="0" data-n="2">+2</button><button type="button" data-t="0" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="0" data-n="-1" aria-label="Remove a team foul">−</button><span class="fl" id="f0">Fouls 0</span><button type="button" data-f="0" data-n="1" aria-label="Add a team foul">+</button></div>
+<span class="bonus" id="b0">Bonus</span></div>
+<div class="team"><label class="lab" for="n1">Team 2 name</label><input id="n1" value="Away" maxlength="16" autocomplete="off"><div class="pts" id="p1" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="Add points"><button type="button" data-t="1" data-n="1">+1</button><button type="button" data-t="1" data-n="2">+2</button><button type="button" data-t="1" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="1" data-n="-1" aria-label="Remove a team foul">−</button><span class="fl" id="f1">Fouls 0</span><button type="button" data-f="1" data-n="1" aria-label="Add a team foul">+</button></div>
+<span class="bonus" id="b1">Bonus</span></div>
+</div>
+<div class="ctl"><button type="button" id="pm" aria-label="Previous period">◀</button><span class="per" id="per" aria-live="polite">Q1</span><button type="button" id="pp" aria-label="Next period">▶</button><button type="button" id="undo">Undo</button><button type="button" id="m1" aria-label="Game clock minus 1 second">−1s</button><button type="button" id="a1" aria-label="Game clock plus 1 second">+1s</button><button type="button" id="full">Full screen</button></div>
+<details><summary>Settings</summary>
+<label for="cfgLen">Period length (minutes)<input type="number" id="cfgLen" min="1" max="20" step="1" value="10"></label>
+<label for="cfgPer">Periods<select id="cfgPer"><option value="4">4 quarters</option><option value="2">2 halves</option></select></label>
+<label for="cfgOt">Overtime (minutes)<input type="number" id="cfgOt" min="1" max="10" step="1" value="5"></label>
+<label for="cfgShot">Shot clock<select id="cfgShot"><option value="24">24 s</option><option value="30">30 s</option><option value="35">35 s</option><option value="0">Off</option></select></label>
+<label for="cfgShort">Short reset<select id="cfgShort"><option value="14">14 s</option><option value="20">20 s</option></select></label>
+<label for="cfgBonus">Team fouls for the bonus<input type="number" id="cfgBonus" min="1" max="15" step="1" value="5"></label>
+<label class="lab" style="display:block"><input type="checkbox" id="cfgSound" checked> Buzzer sound</label>
+<div class="ctl"><button type="button" class="pri" id="apply">Start a new game with these settings</button></div>
+</details>
+<p class="status" id="live" aria-live="polite">Tap the clock or Start to run both clocks. The game is saved in this browser.</p>
+</section>
+
+<h2>How to use the scoreboard</h2>
+<ol><li>Type the team names. Set the period length, quarters or halves and the shot clock in Settings if your league differs from the defaults (10-minute quarters, 5-minute overtime, 24-second shot clock with a 14 reset).</li>
+<li>Tap the game clock, press Start or press Space to start and stop play. The shot clock runs and stops with it.</li>
+<li>Tap +1, +2 or +3 when a team scores. Undo takes back the last score or foul if you hit the wrong team.</li>
+<li>Add a team foul with +. The fouls reset when you move to the next period with ▶.</li>
+<li>Reset the shot clock with Shot 24 on a change of possession, or Shot 14 after an offensive rebound or a kicked ball, depending on your rules. See <a href="basketball-shot-clock-rules.html">shot clock rules</a>.</li>
+<li>Use −1s and +1s to correct the game clock when the officials ask. Horn sounds a short manual horn for substitutions and timeouts.</li></ol>
+<h2>What the numbers mean</h2>
+<p>The <strong>game clock</strong> shows minutes and seconds, then tenths of a second in the last minute, as arena clocks do. At 0.0 the buzzer sounds and both clocks stop. The <strong>shot clock</strong> counts the seconds the team with the ball has left to shoot; tenths show under 5 seconds. If it reaches zero, the violation buzzer sounds and both clocks stop. When the game clock has less time than the shot clock, the shot clock shows a dash: it is off for the rest of the period. <strong>Fouls</strong> are team fouls this period. <strong>BONUS</strong> appears under a team once the other team reaches the bonus number, 5 by default, meaning that team shoots free throws on further non-shooting fouls. Periods run Q1 to Q4 (or H1 and H2), then OT, OT2 and so on.</p>
+<p>The clocks are computed from the time they started, so they stay right if the tab is in the background or you reload. For the rules at the table, see <a href="how-to-keep-score-basketball.html">how to keep score at a basketball game</a>.</p>
+
+<h2>FAQ</h2>
+<h3>When is a team in the bonus?</h3>
+<p>By default, once the other team has 5 team fouls in the period, the same as the Buzzerline app. BONUS shows under the team that shoots free throws. Leagues differ, so you can change the number in Settings.</p>
+<h3>Why does the shot clock show a dash?</h3>
+<p>When the game clock has less time left than the shot clock, the shot clock is turned off, because the period will end before it can run out. It is also off if you turn it off in Settings.</p>
+<h3>Can I change the quarter length?</h3>
+<p>Yes. Settings sets the period length from 1 to 20 minutes, quarters or halves, the overtime length, the shot clock (24, 30 or 35 with a 14 or 20 reset) and the fouls for the bonus.</p>
+<h3>Is the game saved if I reload the page?</h3>
+<p>Yes. The game is saved in this browser, and the clocks are computed from when they started, so a running clock is still right after a reload.</p>
+<h3>Why don't I hear the buzzer on my iPhone?</h3>
+<p>Turn the volume up and check the silent switch: on iPhone, web audio can be muted by it. Tap any button once first, because browsers only allow sound after a tap.</p>
+
+<div class="cta"><h2 style="margin-top:0">Get the full version on iPhone</h2><p><strong>Buzzerline</strong> is a free iPhone and iPad scoreboard for the scorer's table, with a horn that plays even with the silent switch on, timeouts per team, a possession arrow, team colours, an arena layout sideways, and games that survive the app closing. It uses fixed 10-minute quarters and 5-minute overtimes. Buzzerline Pro, a one-time purchase, adds its 24/14 shot clock, a full-screen board on a TV over AirPlay or a cable, and a game log with a box score you can export as a spreadsheet. No ads, no account.</p><p><a class="btn" href="https://apps.apple.com/app/id6847015451?ct=web-buzzerline-tool">Get Buzzerline on the App Store</a></p></div>
+<p><a href="./">← Buzzerline basketball scoreboard app</a> · <a href="how-to-keep-score-basketball.html">How to keep score</a> · <a href="basketball-shot-clock-rules.html">Shot clock rules</a></p>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="scoreboard.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = window.Scoreboard, $ = function (id) { return document.getElementById(id); }, KEY = 'buzzerline.web.game';
+  var now = function () { return Date.now(); }, g = null, ctx = null, sound = true, raf = null, lock = null;
+  try { var j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.clock) g = S.Game.from(j); } catch (e) {}
+  if (!g) g = new S.Game();
+  try { sound = localStorage.getItem(KEY + '.sound') !== '0'; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(g)); } catch (e) {} }
+  function audio() {
+    var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+    if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); return ctx;
+  }
+  document.addEventListener('pointerdown', function () { if (sound) audio(); }, { once: true });
+  function horn(sec) {
+    if (!sound) return; var c = audio(); if (!c) return;
+    var t = c.currentTime, out = c.createGain(), lp = c.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 2200; out.gain.setValueAtTime(0, t);
+    out.gain.linearRampToValueAtTime(0.28, t + 0.02); out.gain.setValueAtTime(0.28, t + sec - 0.05); out.gain.linearRampToValueAtTime(0, t + sec);
+    lp.connect(out); out.connect(c.destination);
+    [233, 311, 466].forEach(function (f) { var o = c.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.connect(lp); o.start(t); o.stop(t + sec + 0.05); });
+  }
+  function wake(on) {
+    if (!('wakeLock' in navigator)) return;
+    if (on && !lock) navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }, function () {});
+    if (!on && lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && g.running()) wake(true); });
+  function say(m) { $('live').textContent = m; }
+  function render() {
+    var t = now(), ev = g.tick(t);
+    if (ev === 'game') { horn(1.2); wake(false); say('End of ' + g.periodLabel() + '. Press ▶ for the next period.'); save(); }
+    if (ev === 'shot') { horn(1.2); wake(false); say('Shot clock violation. Reset the shot clock, then start.'); save(); }
+    var gr = g.clock.remaining(t), sr = g.shot.remaining(t), off = g.shotOff(t);
+    $('gc').textContent = S.fmtClock(gr);
+    $('gc').classList.toggle('run', g.running());
+    $('sc').firstChild.nodeValue = off ? '—' : S.fmtShot(sr);
+    $('sc').classList.toggle('off', off);
+    $('sc').setAttribute('aria-label', off ? 'Shot clock off' : 'Shot clock ' + S.fmtShot(sr));
+    $('ss').textContent = g.running() ? 'Stop' : 'Start';
+    for (var i = 0; i < 2; i++) {
+      $('p' + i).textContent = g.score[i];
+      $('f' + i).textContent = 'Fouls ' + g.fouls[i];
+      $('b' + i).classList.toggle('on', g.inBonus(i));
+    }
+    $('per').textContent = g.periodLabel();
+    $('pm').disabled = g.period <= 1; $('undo').disabled = !g.history.length;
+    if (raf) cancelAnimationFrame(raf);
+    raf = g.running() ? requestAnimationFrame(render) : null;
+  }
+  // rAF pauses in background tabs; this keeps the buzzer on time there too.
+  setInterval(function () { if (g.running()) render(); }, 250);
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function toggle() {
+    if (g.toggle(now())) { wake(true); say('Clock running.'); }
+    else if (g.clock.remaining(now()) <= 0) say('The period is over. Press ▶ for the next period.');
+    else { wake(false); say('Clock stopped at ' + S.fmtClock(g.clock.remaining(now())) + '.'); }
+    save(); loop(); render();
+  }
+  $('gc').addEventListener('click', toggle); $('ss').addEventListener('click', toggle);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === ' ' && !/INPUT|SELECT|TEXTAREA|BUTTON|SUMMARY/.test(e.target.tagName)) { e.preventDefault(); toggle(); }
+    if (e.key === 'Escape' && $('sb').classList.contains('full')) setFull(false);
+  });
+  $('r24').addEventListener('click', function () { g.resetShot(true, now()); save(); render(); say('Shot clock ' + g.cfg.shotFull + '.'); });
+  $('r14').addEventListener('click', function () { g.resetShot(false, now()); save(); render(); say('Shot clock ' + g.cfg.shotShort + '.'); });
+  $('horn').addEventListener('click', function () { horn(0.4); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.t; g.add(t, +b.dataset.n); save(); render(); say(g.names[t] + ' +' + b.dataset.n + ', ' + g.score[0] + ' to ' + g.score[1] + '.'); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-f]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.f; g.foul(t, +b.dataset.n); save(); render(); say(g.names[t] + ' team fouls ' + g.fouls[t] + (g.inBonus(1 - t) ? '. ' + g.names[1 - t] + ' in the bonus.' : '.')); });
+  });
+  $('undo').addEventListener('click', function () { var h = g.undo(); if (h) say('Undid ' + (h.t === 'score' ? '+' + h.n + ' for ' : 'a foul change for ') + g.names[h.team] + '.'); save(); render(); });
+  function period(d) {
+    var p = g.period + d; if (p < 1) return;
+    if (g.running() && !confirm('Stop the clock and go to ' + g.periodLabel(p) + '?')) return;
+    g.setPeriod(p, now()); wake(false); save(); render(); say(g.periodLabel() + ': clock ' + S.fmtClock(g.clock.remaining(now())) + ', team fouls reset.');
+  }
+  $('pp').addEventListener('click', function () { period(1); }); $('pm').addEventListener('click', function () { period(-1); });
+  function adjust(ms) {
+    var t = now(), r = g.clock.remaining(t) + ms; if (r < 0) r = 0; if (r > g.periodMs(g.period)) r = g.periodMs(g.period);
+    g.clock.set(r, t); if (r > 0) g.ended.game = false; save(); render();
+  }
+  $('m1').addEventListener('click', function () { adjust(-1000); }); $('a1').addEventListener('click', function () { adjust(1000); });
+  [0, 1].forEach(function (i) {
+    $('n' + i).value = g.names[i];
+    $('n' + i).addEventListener('input', function () { g.names[i] = this.value.trim() || (i ? 'Away' : 'Home'); save(); });
+  });
+  // Settings
+  function fillCfg() {
+    $('cfgLen').value = g.cfg.periodMin; $('cfgPer').value = g.cfg.periods; $('cfgOt').value = g.cfg.otMin;
+    $('cfgShot').value = g.cfg.shotOn ? g.cfg.shotFull : 0; $('cfgShort').value = g.cfg.shotShort; $('cfgBonus').value = g.cfg.bonusAt; $('cfgSound').checked = sound;
+  }
+  $('cfgSound').addEventListener('change', function () { sound = this.checked; try { localStorage.setItem(KEY + '.sound', sound ? '1' : '0'); } catch (e) {} });
+  $('apply').addEventListener('click', function () {
+    var len = Math.round(+$('cfgLen').value), ot = Math.round(+$('cfgOt').value), bonus = Math.round(+$('cfgBonus').value), shot = +$('cfgShot').value;
+    if (!(len >= 1 && len <= 20 && ot >= 1 && ot <= 10 && bonus >= 1 && bonus <= 15)) { say('Use 1–20 minute periods, 1–10 minute overtime and 1–15 fouls for the bonus.'); return; }
+    if ((g.score[0] || g.score[1] || g.running()) && !confirm('Start a new game? The score is cleared.')) return;
+    var names = g.names.slice();
+    g = new S.Game({ periodMin: len, periods: +$('cfgPer').value, otMin: ot, shotFull: shot || 24, shotShort: +$('cfgShort').value, bonusAt: bonus, shotOn: shot > 0 });
+    g.names = names; wake(false); save(); render(); say('New game: ' + len + '-minute ' + (g.cfg.periods === 2 ? 'halves' : 'quarters') + '.');
+  });
+  function setFull(on) {
+    var sb = $('sb'); $('full').textContent = on ? 'Exit full screen' : 'Full screen';
+    if (on) {
+      var rf = sb.requestFullscreen || sb.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(sb); if (p && p.catch) p.catch(function () { sb.classList.add('full'); }); } catch (e) { sb.classList.add('full'); } } else sb.classList.add('full');
+      sb.dataset.full = '1';
+    } else {
+      sb.classList.remove('full'); delete sb.dataset.full;
+      if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!$('sb').dataset.full); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !$('sb').classList.contains('full')) { delete $('sb').dataset.full; $('full').textContent = 'Full screen'; } });
+  fillCfg(); render(); if (g.running()) { wake(true); loop(); }
+})();
+</script>
+</body></html>
