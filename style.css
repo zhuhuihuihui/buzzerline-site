@@ -16,7 +16,7 @@ nav{flex-wrap:wrap;row-gap:10px}h3{font-weight:700;font-size:18px;margin:26px 0 
 .sb .gclock{flex:2;text-align:center;font:700 clamp(54px,16vw,96px)/1 ui-rounded,-apple-system,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--gold);background:#000;border-radius:16px;padding:14px 6px;border:0;width:100%}
 .sb .gclock.run{color:#7dffa8}.sb .sclock{flex:1;text-align:center;font:700 clamp(40px,12vw,72px)/1 ui-rounded,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#ff8f6b;background:#000;border-radius:16px;padding:14px 4px}
 .sb .sclock.off{color:#7a809c}.sb .lab{display:block;font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:6px}
-.sb .teams{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sb .team{background:var(--surface);border-radius:16px;padding:10px;text-align:center}
+.sb .teams{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.sb .team{background:var(--surface);border-radius:16px;padding:10px;text-align:center}
 .sb .team input{width:100%;font:700 17px ui-rounded,system-ui,sans-serif;text-align:center;color:var(--ink);background:transparent;border:1px solid transparent;border-radius:8px;padding:6px}
 .sb .team input:hover{border-color:rgba(255,255,255,.2)}.sb .pts{font:700 clamp(56px,18vw,88px)/1.05 ui-rounded,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .sb .row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0}.sb .fl{font-size:15px;color:var(--muted)}
@@ -26,3 +26,4 @@ nav{flex-wrap:wrap;row-gap:10px}h3{font-weight:700;font-size:18px;margin:26px 0 
 .sb details{margin-top:12px;color:var(--muted)}.sb details label{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:8px 0;color:var(--ink)}
 .sb select,.sb input[type=number]{font:inherit;min-height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:var(--surface);color:var(--ink);padding:4px 8px}
 .status{font-size:14px;color:var(--muted)}
+.sb .team input{min-width:0}
