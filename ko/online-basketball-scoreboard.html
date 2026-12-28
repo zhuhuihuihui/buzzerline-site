@@ -1,0 +1,196 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>온라인 농구 스코어보드: 경기 시계와 샷 클락</title>
+<meta name="description" content="브라우저에서 쓰는 무료 농구 스코어보드. +1/+2/+3 점수, 팀 파울과 보너스, 쿼터, 경기 시계, 24/14 샷 클락, 버저.">
+<meta name="apple-itunes-app" content="app-id=6847015451">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="온라인 농구 스코어보드: 경기 시계와 샷 클락"><meta property="og:description" content="브라우저에서 쓰는 무료 농구 스코어보드. +1/+2/+3 점수, 팀 파울과 보너스, 쿼터, 경기 시계, 24/14 샷 클락, 버저.">
+<meta property="og:url" content="https://scottzhu.com/buzzerline-site/ko/online-basketball-scoreboard.html"><meta property="og:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="온라인 농구 스코어보드: 경기 시계와 샷 클락">
+<meta name="twitter:description" content="브라우저에서 쓰는 무료 농구 스코어보드. +1/+2/+3 점수, 팀 파울과 보너스, 쿼터, 경기 시계, 24/14 샷 클락, 버저."><meta name="twitter:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/buzzerline-site/ko/online-basketball-scoreboard.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/buzzerline-site/de/online-basketball-scoreboard.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/buzzerline-site/es/online-basketball-scoreboard.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/buzzerline-site/fr/online-basketball-scoreboard.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/buzzerline-site/ja/online-basketball-scoreboard.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/buzzerline-site/ko/online-basketball-scoreboard.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/buzzerline-site/zh-hans/online-basketball-scoreboard.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/buzzerline-site/zh-hant/online-basketball-scoreboard.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css"><!--sz-head--><link rel="stylesheet" href="/assets/sz.css"><!--/sz-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "온라인 농구 스코어보드", "url": "https://scottzhu.com/buzzerline-site/ko/online-basketball-scoreboard.html", "description": "무료 온라인 농구 스코어보드. +1/+2/+3 점수, 팀 파울과 보너스, 쿼터, 경기 시계, 24/14 샷 클락, 버저를 브라우저에서.", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript가 필요합니다. 버저는 Web Audio API를 씁니다.", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "팀은 언제 보너스가 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "팀은 기본적으로 상대 팀이 그 피리어드에 팀 파울 5개가 되면 보너스가 되며, Buzzerline 앱과 같습니다. 보너스는 자유투를 던지는 팀 아래에 표시됩니다. 리그마다 다르므로 설정에서 숫자를 바꿀 수 있습니다."}}, {"@type": "Question", "name": "샷 클락에 대시가 표시되는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "샷 클락에 대시가 표시되는 것은 경기 시계의 남은 시간이 샷 클락보다 적을 때입니다. 샷 클락이 0이 되기 전에 피리어드가 끝나므로 꺼집니다. 설정에서 끈 경우에도 꺼집니다."}}, {"@type": "Question", "name": "쿼터 길이를 바꿀 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 쿼터 길이를 바꿀 수 있습니다. 설정에서 피리어드 길이 1–20분, 쿼터 또는 하프, 연장전 길이, 샷 클락(24, 30, 35초, 리셋 14 또는 20초), 보너스 파울 수를 정합니다."}}, {"@type": "Question", "name": "페이지를 새로 고침해도 경기가 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 경기는 이 브라우저에 저장되고, 시계는 시작한 시점부터 계산되므로 돌아가던 시계도 새로 고침 후에 정확합니다."}}, {"@type": "Question", "name": "iPhone에서 버저가 안 들리는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone에서 버저가 안 들리면 볼륨을 올리고 무음 스위치를 확인하세요. iPhone에서는 무음 스위치가 웹 오디오를 음소거할 수 있습니다. 브라우저는 탭한 뒤에만 소리를 허용하므로 먼저 아무 버튼이나 한 번 탭하세요."}}]}</script>
+</head><body class="sz" data-app="buzzerline"><!--sz-bar--><header class="sz-bar"><div class="sz-wrap"><a class="sz-brand" href="/"><span class="sz-mark">SZ</span>Scott Zhu</a><nav aria-label="Site"><a class="sz-hide" href="/apps.html">앱</a><a class="sz-hide" href="/apps.html#tools">무료 도구</a><a class="sz-cta" href="/#hello">연락하기</a></nav></div></header><!--/sz-bar--><main>
+<nav><a href="./">Buzzerline</a><a href="online-basketball-scoreboard.html">온라인 스코어보드</a><a href="how-to-keep-score-basketball.html">기록 방법</a><a href="../basketball-shot-clock-rules.html">샷 클락</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>온라인 농구 스코어보드</h1>
+<p>점수, 파울, 쿼터, 경기 시계, 샷 클락을 버저와 함께 한 화면에. 코트를 향해 노트북이나 태블릿에 띄우거나 휴대폰으로 조작하세요.</p>
+
+<section class="sb" id="sb" aria-label="농구 스코어보드">
+<div class="clocks">
+<div style="flex:2"><button type="button" class="gclock" id="gc" aria-label="경기 시계. 탭하여 시작 또는 정지">10:00</button><span class="lab" style="text-align:center">경기 시계 · 탭 또는 스페이스</span></div>
+<div class="sclock" id="sc" role="timer" aria-label="샷 클락">24<span class="lab">샷</span></div>
+</div>
+<div class="ctl"><button type="button" class="pri" id="ss">시작</button><button type="button" id="r24">샷 24</button><button type="button" id="r14">샷 14</button><button type="button" id="horn">버저</button></div>
+<div class="teams">
+<div class="team"><label class="lab" for="n0">팀 1 이름</label><input id="n0" value="홈" maxlength="16" autocomplete="off"><div class="pts" id="p0" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="점수 추가"><button type="button" data-t="0" data-n="1">+1</button><button type="button" data-t="0" data-n="2">+2</button><button type="button" data-t="0" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="0" data-n="-1" aria-label="팀 파울 하나 빼기">−</button><span class="fl" id="f0">파울 0</span><button type="button" data-f="0" data-n="1" aria-label="팀 파울 하나 추가">+</button></div>
+<span class="bonus" id="b0">보너스</span></div>
+<div class="team"><label class="lab" for="n1">팀 2 이름</label><input id="n1" value="원정" maxlength="16" autocomplete="off"><div class="pts" id="p1" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="점수 추가"><button type="button" data-t="1" data-n="1">+1</button><button type="button" data-t="1" data-n="2">+2</button><button type="button" data-t="1" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="1" data-n="-1" aria-label="팀 파울 하나 빼기">−</button><span class="fl" id="f1">파울 0</span><button type="button" data-f="1" data-n="1" aria-label="팀 파울 하나 추가">+</button></div>
+<span class="bonus" id="b1">보너스</span></div>
+</div>
+<div class="ctl"><button type="button" id="pm" aria-label="이전 피리어드">◀</button><span class="per" id="per" aria-live="polite">1쿼터</span><button type="button" id="pp" aria-label="다음 피리어드">▶</button><button type="button" id="undo">실행 취소</button><button type="button" id="m1" aria-label="경기 시계 1초 빼기">−1s</button><button type="button" id="a1" aria-label="경기 시계 1초 더하기">+1s</button><button type="button" id="full">전체 화면</button></div>
+<details><summary>설정</summary>
+<label for="cfgLen">피리어드 길이(분)<input type="number" id="cfgLen" min="1" max="20" step="1" value="10"></label>
+<label for="cfgPer">피리어드<select id="cfgPer"><option value="4">4쿼터</option><option value="2">2하프</option></select></label>
+<label for="cfgOt">연장전(분)<input type="number" id="cfgOt" min="1" max="10" step="1" value="5"></label>
+<label for="cfgShot">샷 클락<select id="cfgShot"><option value="24">24초</option><option value="30">30초</option><option value="35">35초</option><option value="0">끔</option></select></label>
+<label for="cfgShort">짧은 리셋<select id="cfgShort"><option value="14">14초</option><option value="20">20초</option></select></label>
+<label for="cfgBonus">보너스까지 팀 파울 수<input type="number" id="cfgBonus" min="1" max="15" step="1" value="5"></label>
+<label class="lab" style="display:block"><input type="checkbox" id="cfgSound" checked> 버저 소리</label>
+<div class="ctl"><button type="button" class="pri" id="apply">이 설정으로 새 경기 시작</button></div>
+</details>
+<p class="status" id="live" aria-live="polite">시계나 시작을 탭하면 두 시계가 모두 돌아갑니다. 경기는 이 브라우저에 저장됩니다.</p>
+</section>
+
+<h2>스코어보드 사용법</h2>
+<ol><li>팀 이름을 입력합니다. 리그 규정이 기본값(10분 쿼터, 5분 연장전, 14초 리셋이 있는 24초 샷 클락)과 다르면 설정에서 피리어드 길이, 쿼터 또는 하프, 샷 클락을 바꿉니다.</li>
+<li>경기 시계를 탭하거나 시작 또는 스페이스 키를 눌러 경기를 시작하고 멈춥니다. 샷 클락도 함께 돌고 멈춥니다.</li>
+<li>팀이 득점하면 +1, +2, +3을 탭합니다. 다른 팀에 넣었다면 실행 취소로 마지막 득점이나 파울을 되돌립니다.</li>
+<li>+로 팀 파울을 추가합니다. ▶로 다음 피리어드로 넘어가면 파울이 리셋됩니다.</li>
+<li>규칙에 따라 공격권이 바뀌면 샷 24, 공격 리바운드나 킥 볼 뒤에는 샷 14로 샷 클락을 리셋합니다. <a href="../basketball-shot-clock-rules.html">샷 클락 규칙</a>(영어)을 보세요.</li>
+<li>심판이 요청하면 −1s와 +1s로 경기 시계를 고칩니다. 버저는 교체와 타임아웃용 짧은 수동 버저를 울립니다.</li></ol>
+<h2>숫자의 의미</h2>
+<p><strong>경기 시계</strong>는 분과 초를 보여 주고, 마지막 1분에는 경기장 시계처럼 0.1초 단위까지 보여 줍니다. 0.0이 되면 버저가 울리고 두 시계가 멈춥니다. <strong>샷 클락</strong>은 공을 가진 팀이 슛하기까지 남은 초를 세며, 5초 미만에서는 0.1초 단위로 표시합니다. 0이 되면 바이올레이션 버저가 울리고 두 시계가 멈춥니다. 경기 시계의 남은 시간이 샷 클락보다 적으면 샷 클락은 대시를 표시하며, 그 피리어드의 남은 시간 동안 꺼집니다. <strong>파울</strong>은 이번 피리어드의 팀 파울입니다. 상대 팀이 보너스 기준(기본값 5)에 도달하면 팀 아래에 <strong>보너스</strong>가 표시되고, 그 팀은 이후 슈팅이 아닌 파울에서 자유투를 던집니다. 피리어드는 1쿼터부터 4쿼터(또는 1하프와 2하프)까지, 그다음 연장, 연장 2 순으로 이어집니다.</p>
+<p>시계는 시작한 시점부터 계산되므로, 탭이 백그라운드에 있거나 새로 고침해도 정확합니다. 기록석의 규칙은 <a href="how-to-keep-score-basketball.html">농구 경기 기록하는 방법</a>을 보세요.</p>
+
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>팀은 언제 보너스가 되나요?</h3>
+<p>팀은 기본적으로 상대 팀이 그 피리어드에 팀 파울 5개가 되면 보너스가 되며, Buzzerline 앱과 같습니다. 보너스는 자유투를 던지는 팀 아래에 표시됩니다. 리그마다 다르므로 설정에서 숫자를 바꿀 수 있습니다.</p>
+<h3>샷 클락에 대시가 표시되는 이유는 무엇인가요?</h3>
+<p>샷 클락에 대시가 표시되는 것은 경기 시계의 남은 시간이 샷 클락보다 적을 때입니다. 샷 클락이 0이 되기 전에 피리어드가 끝나므로 꺼집니다. 설정에서 끈 경우에도 꺼집니다.</p>
+<h3>쿼터 길이를 바꿀 수 있나요?</h3>
+<p>네, 쿼터 길이를 바꿀 수 있습니다. 설정에서 피리어드 길이 1–20분, 쿼터 또는 하프, 연장전 길이, 샷 클락(24, 30, 35초, 리셋 14 또는 20초), 보너스 파울 수를 정합니다.</p>
+<h3>페이지를 새로 고침해도 경기가 저장되나요?</h3>
+<p>네, 경기는 이 브라우저에 저장되고, 시계는 시작한 시점부터 계산되므로 돌아가던 시계도 새로 고침 후에 정확합니다.</p>
+<h3>iPhone에서 버저가 안 들리는 이유는 무엇인가요?</h3>
+<p>iPhone에서 버저가 안 들리면 볼륨을 올리고 무음 스위치를 확인하세요. iPhone에서는 무음 스위치가 웹 오디오를 음소거할 수 있습니다. 브라우저는 탭한 뒤에만 소리를 허용하므로 먼저 아무 버튼이나 한 번 탭하세요.</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhone용 정식 버전</h2><p><strong>Buzzerline</strong>은 기록석을 위한 무료 iPhone·iPad 스코어보드입니다. 무음 스위치가 켜져 있어도 울리는 버저, 팀별 타임아웃, 공격권 화살표, 팀 색상, 가로 경기장 화면이 있고, 앱을 닫아도 경기가 남습니다. 고정된 10분 쿼터와 5분 연장전을 씁니다. 1회 구매인 Buzzerline Pro는 24/14 샷 클락, AirPlay나 케이블로 TV에 띄우는 전체 화면 스코어보드, 스프레드시트로 내보낼 수 있는 박스 스코어 포함 경기 기록을 추가합니다. 광고도 계정도 없습니다.</p><p><a class="btn" href="https://apps.apple.com/app/id6847015451?ct=web-buzzerline-ko">App Store에서 Buzzerline 받기</a></p></div>
+<p><a href="./">← 농구 스코어보드 앱 Buzzerline</a> · <a href="how-to-keep-score-basketball.html">기록 방법</a> · <a href="../basketball-shot-clock-rules.html">샷 클락 규칙(영어)</a></p>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../online-basketball-scoreboard.html" hreflang="en" lang="en">English</a> · <a href="../de/online-basketball-scoreboard.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-basketball-scoreboard.html" hreflang="es" lang="es">Español</a> · <a href="../fr/online-basketball-scoreboard.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/online-basketball-scoreboard.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/online-basketball-scoreboard.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/online-basketball-scoreboard.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../scoreboard.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = window.Scoreboard, $ = function (id) { return document.getElementById(id); }, KEY = 'buzzerline.web.game';
+  var now = function () { return Date.now(); }, g = null, ctx = null, sound = true, raf = null, lock = null;
+  try { var j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.clock) g = S.Game.from(j); } catch (e) {}
+  if (!g) g = new S.Game();
+  try { sound = localStorage.getItem(KEY + '.sound') !== '0'; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(g)); } catch (e) {} }
+  function audio() {
+    var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+    if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); return ctx;
+  }
+  document.addEventListener('pointerdown', function () { if (sound) audio(); }, { once: true });
+  function horn(sec) {
+    if (!sound) return; var c = audio(); if (!c) return;
+    var t = c.currentTime, out = c.createGain(), lp = c.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 2200; out.gain.setValueAtTime(0, t);
+    out.gain.linearRampToValueAtTime(0.28, t + 0.02); out.gain.setValueAtTime(0.28, t + sec - 0.05); out.gain.linearRampToValueAtTime(0, t + sec);
+    lp.connect(out); out.connect(c.destination);
+    [233, 311, 466].forEach(function (f) { var o = c.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.connect(lp); o.start(t); o.stop(t + sec + 0.05); });
+  }
+  function wake(on) {
+    if (!('wakeLock' in navigator)) return;
+    if (on && !lock) navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }, function () {});
+    if (!on && lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && g.running()) wake(true); });
+  function say(m) { $('live').textContent = m; }
+  function render() {
+    var t = now(), ev = g.tick(t);
+    if (ev === 'game') { horn(1.2); wake(false); say(g.periodLabel() + ' 종료. ▶를 눌러 다음 피리어드로.'); save(); }
+    if (ev === 'shot') { horn(1.2); wake(false); say('샷 클락 바이올레이션. 샷 클락을 리셋한 뒤 시작하세요.'); save(); }
+    var gr = g.clock.remaining(t), sr = g.shot.remaining(t), off = g.shotOff(t);
+    $('gc').textContent = S.fmtClock(gr);
+    $('gc').classList.toggle('run', g.running());
+    $('sc').firstChild.nodeValue = off ? '—' : S.fmtShot(sr);
+    $('sc').classList.toggle('off', off);
+    $('sc').setAttribute('aria-label', off ? '샷 클락 꺼짐' : '샷 클락 ' + S.fmtShot(sr));
+    $('ss').textContent = g.running() ? '정지' : '시작';
+    for (var i = 0; i < 2; i++) {
+      $('p' + i).textContent = g.score[i];
+      $('f' + i).textContent = '파울 ' + g.fouls[i];
+      $('b' + i).classList.toggle('on', g.inBonus(i));
+    }
+    $('per').textContent = g.periodLabel();
+    $('pm').disabled = g.period <= 1; $('undo').disabled = !g.history.length;
+    if (raf) cancelAnimationFrame(raf);
+    raf = g.running() ? requestAnimationFrame(render) : null;
+  }
+  // rAF pauses in background tabs; this keeps the buzzer on time there too.
+  setInterval(function () { if (g.running()) render(); }, 250);
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function toggle() {
+    if (g.toggle(now())) { wake(true); say('시계 작동 중.'); }
+    else if (g.clock.remaining(now()) <= 0) say('피리어드가 끝났습니다. ▶를 눌러 다음 피리어드로.');
+    else { wake(false); say('시계 정지: ' + S.fmtClock(g.clock.remaining(now())) + '.'); }
+    save(); loop(); render();
+  }
+  $('gc').addEventListener('click', toggle); $('ss').addEventListener('click', toggle);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === ' ' && !/INPUT|SELECT|TEXTAREA|BUTTON|SUMMARY/.test(e.target.tagName)) { e.preventDefault(); toggle(); }
+    if (e.key === 'Escape' && $('sb').classList.contains('full')) setFull(false);
+  });
+  $('r24').addEventListener('click', function () { g.resetShot(true, now()); save(); render(); say('샷 클락 ' + g.cfg.shotFull + '.'); });
+  $('r14').addEventListener('click', function () { g.resetShot(false, now()); save(); render(); say('샷 클락 ' + g.cfg.shotShort + '.'); });
+  $('horn').addEventListener('click', function () { horn(0.4); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.t; g.add(t, +b.dataset.n); save(); render(); say(g.names[t] + ' +' + b.dataset.n + ', ' + g.score[0] + ' 대 ' + g.score[1] + '.'); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-f]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.f; g.foul(t, +b.dataset.n); save(); render(); say(g.names[t] + ' 팀 파울 ' + g.fouls[t] + (g.inBonus(1 - t) ? '. ' + g.names[1 - t] + ' 보너스.' : '.')); });
+  });
+  $('undo').addEventListener('click', function () { var h = g.undo(); if (h) say('실행 취소: ' + g.names[h.team] + (h.t === 'score' ? ' +' + h.n : ' 파울 변경') + '.'); save(); render(); });
+  function period(d) {
+    var p = g.period + d; if (p < 1) return;
+    if (g.running() && !confirm('시계를 멈추고 ' + g.periodLabel(p) + '(으)로 이동할까요?')) return;
+    g.setPeriod(p, now()); wake(false); save(); render(); say(g.periodLabel() + ': 시계 ' + S.fmtClock(g.clock.remaining(now())) + ', 팀 파울 리셋.');
+  }
+  $('pp').addEventListener('click', function () { period(1); }); $('pm').addEventListener('click', function () { period(-1); });
+  function adjust(ms) {
+    var t = now(), r = g.clock.remaining(t) + ms; if (r < 0) r = 0; if (r > g.periodMs(g.period)) r = g.periodMs(g.period);
+    g.clock.set(r, t); if (r > 0) g.ended.game = false; save(); render();
+  }
+  $('m1').addEventListener('click', function () { adjust(-1000); }); $('a1').addEventListener('click', function () { adjust(1000); });
+  [0, 1].forEach(function (i) {
+    $('n' + i).value = g.names[i];
+    $('n' + i).addEventListener('input', function () { g.names[i] = this.value.trim() || (i ? '원정' : '홈'); save(); });
+  });
+  // Settings
+  function fillCfg() {
+    $('cfgLen').value = g.cfg.periodMin; $('cfgPer').value = g.cfg.periods; $('cfgOt').value = g.cfg.otMin;
+    $('cfgShot').value = g.cfg.shotOn ? g.cfg.shotFull : 0; $('cfgShort').value = g.cfg.shotShort; $('cfgBonus').value = g.cfg.bonusAt; $('cfgSound').checked = sound;
+  }
+  $('cfgSound').addEventListener('change', function () { sound = this.checked; try { localStorage.setItem(KEY + '.sound', sound ? '1' : '0'); } catch (e) {} });
+  $('apply').addEventListener('click', function () {
+    var len = Math.round(+$('cfgLen').value), ot = Math.round(+$('cfgOt').value), bonus = Math.round(+$('cfgBonus').value), shot = +$('cfgShot').value;
+    if (!(len >= 1 && len <= 20 && ot >= 1 && ot <= 10 && bonus >= 1 && bonus <= 15)) { say('피리어드는 1–20분, 연장전은 1–10분, 보너스 파울은 1–15개로 설정하세요.'); return; }
+    if ((g.score[0] || g.score[1] || g.running()) && !confirm('새 경기를 시작할까요? 점수가 지워집니다.')) return;
+    var names = g.names.slice();
+    g = new S.Game({ periodMin: len, periods: +$('cfgPer').value, otMin: ot, shotFull: shot || 24, shotShort: +$('cfgShort').value, bonusAt: bonus, shotOn: shot > 0 });
+    g.names = names; wake(false); save(); render(); say('새 경기: ' + len + '분 ' + (g.cfg.periods === 2 ? '하프' : '쿼터') + '.');
+  });
+  function setFull(on) {
+    var sb = $('sb'); $('full').textContent = on ? '전체 화면 종료' : '전체 화면';
+    if (on) {
+      var rf = sb.requestFullscreen || sb.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(sb); if (p && p.catch) p.catch(function () { sb.classList.add('full'); }); } catch (e) { sb.classList.add('full'); } } else sb.classList.add('full');
+      sb.dataset.full = '1';
+    } else {
+      sb.classList.remove('full'); delete sb.dataset.full;
+      if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!$('sb').dataset.full); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !$('sb').classList.contains('full')) { delete $('sb').dataset.full; $('full').textContent = '전체 화면'; } });
+  fillCfg(); render(); if (g.running()) { wake(true); loop(); }
+})();
+</script>
+</body></html>

@@ -1,0 +1,196 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>線上籃球記分板：比賽計時器與 24 秒進攻計時</title>
+<meta name="description" content="瀏覽器裡的免費籃球記分板：+1/+2/+3 計分、全隊犯規與罰球線、節次、比賽計時器、24/14 秒進攻計時器和蜂鳴器。">
+<meta name="apple-itunes-app" content="app-id=6847015451">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="線上籃球記分板：比賽計時器與 24 秒進攻計時"><meta property="og:description" content="瀏覽器裡的免費籃球記分板：+1/+2/+3 計分、全隊犯規與罰球線、節次、比賽計時器、24/14 秒進攻計時器和蜂鳴器。">
+<meta property="og:url" content="https://scottzhu.com/buzzerline-site/zh-hant/online-basketball-scoreboard.html"><meta property="og:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="線上籃球記分板：比賽計時器與 24 秒進攻計時">
+<meta name="twitter:description" content="瀏覽器裡的免費籃球記分板：+1/+2/+3 計分、全隊犯規與罰球線、節次、比賽計時器、24/14 秒進攻計時器和蜂鳴器。"><meta name="twitter:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/buzzerline-site/zh-hant/online-basketball-scoreboard.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/buzzerline-site/de/online-basketball-scoreboard.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/buzzerline-site/es/online-basketball-scoreboard.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/buzzerline-site/fr/online-basketball-scoreboard.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/buzzerline-site/ja/online-basketball-scoreboard.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/buzzerline-site/ko/online-basketball-scoreboard.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/buzzerline-site/zh-hans/online-basketball-scoreboard.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/buzzerline-site/zh-hant/online-basketball-scoreboard.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css"><!--sz-head--><link rel="stylesheet" href="/assets/sz.css"><!--/sz-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "線上籃球記分板", "url": "https://scottzhu.com/buzzerline-site/zh-hant/online-basketball-scoreboard.html", "description": "免費的線上籃球記分板：+1/+2/+3 計分、全隊犯規與罰球線、節次、比賽計時器、24/14 秒進攻計時器和蜂鳴器，在瀏覽器中使用。", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "browserRequirements": "需要 JavaScript。蜂鳴器使用 Web Audio API。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "zh-Hant"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "球隊什麼時候進入罰球線？", "acceptedAnswer": {"@type": "Answer", "text": "球隊進入罰球線的預設條件是對方球隊在本節有 5 次全隊犯規，和 Buzzerline App 一樣。「罰球線」顯示在罰球的一方下面。各聯賽規定不同，所以可以在「設定」裡修改這個數字。"}}, {"@type": "Question", "name": "進攻計時器為什麼顯示短橫線？", "acceptedAnswer": {"@type": "Answer", "text": "進攻計時器顯示短橫線，是因為比賽計時器剩餘時間少於進攻計時器：本節會在它歸零前結束，所以它關閉了。如果在「設定」裡關閉了它，也會這樣顯示。"}}, {"@type": "Question", "name": "可以修改每節時長嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，每節時長可以修改。在「設定」裡可以選擇每節 1 到 20 分鐘、四節或上下半場、延長賽時長、進攻計時器（24、30 或 35 秒，可重置為 14 或 20 秒）以及進入罰球線的犯規數。"}}, {"@type": "Question", "name": "重新載入頁面後比賽還在嗎？", "acceptedAnswer": {"@type": "Answer", "text": "在，比賽儲存在此瀏覽器中，計時器根據開始的時間計算，所以正在走的計時器在重新載入後依然準確。"}}, {"@type": "Question", "name": "為什麼我的 iPhone 上聽不到蜂鳴器？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone 上聽不到蜂鳴器時，請調高音量並檢查靜音開關：在 iPhone 上，靜音開關可能會讓網頁聲音靜音。請先輕點任意按鈕一次，因為瀏覽器只允許在輕點之後播放聲音。"}}]}</script>
+</head><body class="sz" data-app="buzzerline"><!--sz-bar--><header class="sz-bar"><div class="sz-wrap"><a class="sz-brand" href="/"><span class="sz-mark">SZ</span>Scott Zhu</a><nav aria-label="Site"><a class="sz-hide" href="/apps.html">App</a><a class="sz-hide" href="/apps.html#tools">免費工具</a><a class="sz-cta" href="/#hello">聯絡我</a></nav></div></header><!--/sz-bar--><main>
+<nav><a href="./">Buzzerline</a><a href="online-basketball-scoreboard.html">線上記分板</a><a href="how-to-keep-score-basketball.html">怎麼記分</a><a href="../basketball-shot-clock-rules.html">進攻計時</a><a href="../support">支援</a></nav>
+<p class="k">免費工具 · 在瀏覽器中使用</p>
+<h1>線上籃球記分板</h1>
+<p>比分、犯規、節次、比賽計時器和進攻計時器都在一個螢幕上，還有蜂鳴器。放在面向球場的筆電或平板上，或者用手機操作。</p>
+
+<section class="sb" id="sb" aria-label="籃球記分板">
+<div class="clocks">
+<div style="flex:2"><button type="button" class="gclock" id="gc" aria-label="比賽計時器。輕點開始或停止">10:00</button><span class="lab" style="text-align:center">比賽計時器 · 輕點或按空格</span></div>
+<div class="sclock" id="sc" role="timer" aria-label="進攻計時器">24<span class="lab">進攻</span></div>
+</div>
+<div class="ctl"><button type="button" class="pri" id="ss">開始</button><button type="button" id="r24">進攻 24</button><button type="button" id="r14">進攻 14</button><button type="button" id="horn">蜂鳴</button></div>
+<div class="teams">
+<div class="team"><label class="lab" for="n0">球隊 1 名稱</label><input id="n0" value="主隊" maxlength="16" autocomplete="off"><div class="pts" id="p0" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="加分"><button type="button" data-t="0" data-n="1">+1</button><button type="button" data-t="0" data-n="2">+2</button><button type="button" data-t="0" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="0" data-n="-1" aria-label="減少一次全隊犯規">−</button><span class="fl" id="f0">犯規 0</span><button type="button" data-f="0" data-n="1" aria-label="增加一次全隊犯規">+</button></div>
+<span class="bonus" id="b0">罰球線</span></div>
+<div class="team"><label class="lab" for="n1">球隊 2 名稱</label><input id="n1" value="客隊" maxlength="16" autocomplete="off"><div class="pts" id="p1" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="加分"><button type="button" data-t="1" data-n="1">+1</button><button type="button" data-t="1" data-n="2">+2</button><button type="button" data-t="1" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="1" data-n="-1" aria-label="減少一次全隊犯規">−</button><span class="fl" id="f1">犯規 0</span><button type="button" data-f="1" data-n="1" aria-label="增加一次全隊犯規">+</button></div>
+<span class="bonus" id="b1">罰球線</span></div>
+</div>
+<div class="ctl"><button type="button" id="pm" aria-label="上一節">◀</button><span class="per" id="per" aria-live="polite">第1節</span><button type="button" id="pp" aria-label="下一節">▶</button><button type="button" id="undo">撤銷</button><button type="button" id="m1" aria-label="比賽計時器減 1 秒">−1s</button><button type="button" id="a1" aria-label="比賽計時器加 1 秒">+1s</button><button type="button" id="full">全螢幕</button></div>
+<details><summary>設定</summary>
+<label for="cfgLen">每節時長（分鐘）<input type="number" id="cfgLen" min="1" max="20" step="1" value="10"></label>
+<label for="cfgPer">賽制<select id="cfgPer"><option value="4">4 節</option><option value="2">上下半場</option></select></label>
+<label for="cfgOt">延長賽（分鐘）<input type="number" id="cfgOt" min="1" max="10" step="1" value="5"></label>
+<label for="cfgShot">進攻計時器<select id="cfgShot"><option value="24">24 秒</option><option value="30">30 秒</option><option value="35">35 秒</option><option value="0">關閉</option></select></label>
+<label for="cfgShort">短重置<select id="cfgShort"><option value="14">14 秒</option><option value="20">20 秒</option></select></label>
+<label for="cfgBonus">進入罰球線的全隊犯規數<input type="number" id="cfgBonus" min="1" max="15" step="1" value="5"></label>
+<label class="lab" style="display:block"><input type="checkbox" id="cfgSound" checked> 蜂鳴聲</label>
+<div class="ctl"><button type="button" class="pri" id="apply">用這些設定開始新比賽</button></div>
+</details>
+<p class="status" id="live" aria-live="polite">輕點計時器或「開始」讓兩個計時器一起執行。比賽儲存在此瀏覽器中。</p>
+</section>
+
+<h2>如何使用記分板</h2>
+<ol><li>輸入隊名。如果你的聯賽和預設設定（每節 10 分鐘、延長賽 5 分鐘、24 秒進攻計時並可重置為 14 秒）不同，在「設定」裡調整每節時長、四節或上下半場以及進攻計時器。</li>
+<li>輕點比賽計時器、按「開始」或空格鍵來開始和停止比賽。進攻計時器隨之執行和停止。</li>
+<li>球隊得分時輕點 +1、+2 或 +3。加錯隊時，「撤銷」可以收回上一次得分或犯規。</li>
+<li>用 + 增加一次全隊犯規。用 ▶ 進入下一節時犯規清零。</li>
+<li>根據你的規則，球權轉換時用「進攻 24」重置進攻計時器，進攻籃板或腳踢球后用「進攻 14」。請看<a href="../basketball-shot-clock-rules.html">進攻計時規則</a>（英文）。</li>
+<li>裁判要求時，用 −1s 和 +1s 校正比賽計時器。「蜂鳴」會發出一聲短促的手動蜂鳴，用於換人和暫停。</li></ol>
+<h2>數字的含義</h2>
+<p><strong>比賽計時器</strong>顯示分和秒，最後一分鐘像球館計時器一樣顯示十分之一秒。到 0.0 時蜂鳴器響起，兩個計時器都停止。<strong>進攻計時器</strong>計算持球隊剩餘的出手秒數，低於 5 秒時顯示十分之一秒。歸零時響起違例蜂鳴，兩個計時器都停止。當比賽計時器剩餘時間少於進攻計時器時，進攻計時器顯示一條短橫線：本節剩餘時間內它關閉。<strong>犯規</strong>是本節的全隊犯規。對方球隊達到罰球線犯規數（預設 5 次）後，本隊下方出現<strong>罰球線</strong>，表示之後對方的非投籃犯規由本隊罰球。節次從第1節到第4節（或第1半場和第2半場），然後是延長賽、延長賽2，依此類推。</p>
+<p>計時器根據開始的時間計算，所以標籤頁在後臺或重新載入後依然準確。記錄臺的規則請看<a href="how-to-keep-score-basketball.html">籃球比賽怎麼記分</a>。</p>
+
+<h2 id="faq">常見問題</h2>
+<h3>球隊什麼時候進入罰球線？</h3>
+<p>球隊進入罰球線的預設條件是對方球隊在本節有 5 次全隊犯規，和 Buzzerline App 一樣。「罰球線」顯示在罰球的一方下面。各聯賽規定不同，所以可以在「設定」裡修改這個數字。</p>
+<h3>進攻計時器為什麼顯示短橫線？</h3>
+<p>進攻計時器顯示短橫線，是因為比賽計時器剩餘時間少於進攻計時器：本節會在它歸零前結束，所以它關閉了。如果在「設定」裡關閉了它，也會這樣顯示。</p>
+<h3>可以修改每節時長嗎？</h3>
+<p>可以，每節時長可以修改。在「設定」裡可以選擇每節 1 到 20 分鐘、四節或上下半場、延長賽時長、進攻計時器（24、30 或 35 秒，可重置為 14 或 20 秒）以及進入罰球線的犯規數。</p>
+<h3>重新載入頁面後比賽還在嗎？</h3>
+<p>在，比賽儲存在此瀏覽器中，計時器根據開始的時間計算，所以正在走的計時器在重新載入後依然準確。</p>
+<h3>為什麼我的 iPhone 上聽不到蜂鳴器？</h3>
+<p>iPhone 上聽不到蜂鳴器時，請調高音量並檢查靜音開關：在 iPhone 上，靜音開關可能會讓網頁聲音靜音。請先輕點任意按鈕一次，因為瀏覽器只允許在輕點之後播放聲音。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhone 完整版</h2><p><strong>Buzzerline</strong> 是為記錄臺打造的免費 iPhone 和 iPad 記分板，蜂鳴器在靜音開關開啟時也會響，有每隊暫停、球權箭頭、球隊顏色、橫屏球館檢視，App 關閉後比賽也不會丟失。它使用固定的每節 10 分鐘和 5 分鐘延長賽。一次性買斷的 Buzzerline Pro 增加 24/14 秒進攻計時器、透過 AirPlay 或線纜在電視上全螢幕顯示記分板，以及可匯出為電子表格、帶技術統計的比賽記錄。無廣告，無需帳號。</p><p><a class="btn" href="https://apps.apple.com/app/id6847015451?ct=web-buzzerline-zh-hant">在 App Store 獲取 Buzzerline</a></p></div>
+<p><a href="./">← 籃球記分板 App Buzzerline</a> · <a href="how-to-keep-score-basketball.html">怎麼記分</a> · <a href="../basketball-shot-clock-rules.html">進攻計時規則（英文）</a></p>
+<footer>© 2026 Scott Zhu（App Store 開發者名稱：建慧 朱） · <a href="../privacy">隱私權</a> · <a href="../support">支援</a> · <a href="https://scottzhu.com/apps.html">更多 App</a><!--langs--><br><span class="langs"><a href="../online-basketball-scoreboard.html" hreflang="en" lang="en">English</a> · <a href="../de/online-basketball-scoreboard.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-basketball-scoreboard.html" hreflang="es" lang="es">Español</a> · <a href="../fr/online-basketball-scoreboard.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/online-basketball-scoreboard.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/online-basketball-scoreboard.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/online-basketball-scoreboard.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <span lang="zh-Hant" aria-current="page">繁體中文</span></span><!--/langs--></footer></main>
+<script src="../scoreboard.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = window.Scoreboard, $ = function (id) { return document.getElementById(id); }, KEY = 'buzzerline.web.game';
+  var now = function () { return Date.now(); }, g = null, ctx = null, sound = true, raf = null, lock = null;
+  try { var j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.clock) g = S.Game.from(j); } catch (e) {}
+  if (!g) g = new S.Game();
+  try { sound = localStorage.getItem(KEY + '.sound') !== '0'; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(g)); } catch (e) {} }
+  function audio() {
+    var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+    if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); return ctx;
+  }
+  document.addEventListener('pointerdown', function () { if (sound) audio(); }, { once: true });
+  function horn(sec) {
+    if (!sound) return; var c = audio(); if (!c) return;
+    var t = c.currentTime, out = c.createGain(), lp = c.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 2200; out.gain.setValueAtTime(0, t);
+    out.gain.linearRampToValueAtTime(0.28, t + 0.02); out.gain.setValueAtTime(0.28, t + sec - 0.05); out.gain.linearRampToValueAtTime(0, t + sec);
+    lp.connect(out); out.connect(c.destination);
+    [233, 311, 466].forEach(function (f) { var o = c.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.connect(lp); o.start(t); o.stop(t + sec + 0.05); });
+  }
+  function wake(on) {
+    if (!('wakeLock' in navigator)) return;
+    if (on && !lock) navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }, function () {});
+    if (!on && lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && g.running()) wake(true); });
+  function say(m) { $('live').textContent = m; }
+  function render() {
+    var t = now(), ev = g.tick(t);
+    if (ev === 'game') { horn(1.2); wake(false); say(g.periodLabel() + '結束。按 ▶ 進入下一節。'); save(); }
+    if (ev === 'shot') { horn(1.2); wake(false); say('進攻時間違例。請重置進攻計時器，然後開始。'); save(); }
+    var gr = g.clock.remaining(t), sr = g.shot.remaining(t), off = g.shotOff(t);
+    $('gc').textContent = S.fmtClock(gr);
+    $('gc').classList.toggle('run', g.running());
+    $('sc').firstChild.nodeValue = off ? '—' : S.fmtShot(sr);
+    $('sc').classList.toggle('off', off);
+    $('sc').setAttribute('aria-label', off ? '進攻計時器已關閉' : '進攻計時 ' + S.fmtShot(sr));
+    $('ss').textContent = g.running() ? '停止' : '開始';
+    for (var i = 0; i < 2; i++) {
+      $('p' + i).textContent = g.score[i];
+      $('f' + i).textContent = '犯規 ' + g.fouls[i];
+      $('b' + i).classList.toggle('on', g.inBonus(i));
+    }
+    $('per').textContent = g.periodLabel();
+    $('pm').disabled = g.period <= 1; $('undo').disabled = !g.history.length;
+    if (raf) cancelAnimationFrame(raf);
+    raf = g.running() ? requestAnimationFrame(render) : null;
+  }
+  // rAF pauses in background tabs; this keeps the buzzer on time there too.
+  setInterval(function () { if (g.running()) render(); }, 250);
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function toggle() {
+    if (g.toggle(now())) { wake(true); say('計時中。'); }
+    else if (g.clock.remaining(now()) <= 0) say('本節已結束。按 ▶ 進入下一節。');
+    else { wake(false); say('計時器停在 ' + S.fmtClock(g.clock.remaining(now())) + '。'); }
+    save(); loop(); render();
+  }
+  $('gc').addEventListener('click', toggle); $('ss').addEventListener('click', toggle);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === ' ' && !/INPUT|SELECT|TEXTAREA|BUTTON|SUMMARY/.test(e.target.tagName)) { e.preventDefault(); toggle(); }
+    if (e.key === 'Escape' && $('sb').classList.contains('full')) setFull(false);
+  });
+  $('r24').addEventListener('click', function () { g.resetShot(true, now()); save(); render(); say('進攻計時 ' + g.cfg.shotFull + '。'); });
+  $('r14').addEventListener('click', function () { g.resetShot(false, now()); save(); render(); say('進攻計時 ' + g.cfg.shotShort + '。'); });
+  $('horn').addEventListener('click', function () { horn(0.4); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.t; g.add(t, +b.dataset.n); save(); render(); say(g.names[t] + ' +' + b.dataset.n + ', ' + g.score[0] + ' 比 ' + g.score[1] + '。'); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-f]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.f; g.foul(t, +b.dataset.n); save(); render(); say(g.names[t] + ' 全隊犯規 ' + g.fouls[t] + (g.inBonus(1 - t) ? '。' + g.names[1 - t] + '進入罰球線。' : '。')); });
+  });
+  $('undo').addEventListener('click', function () { var h = g.undo(); if (h) say('已撤銷' + g.names[h.team] + (h.t === 'score' ? '的 +' + h.n : '的犯規改動') + '。'); save(); render(); });
+  function period(d) {
+    var p = g.period + d; if (p < 1) return;
+    if (g.running() && !confirm('停止計時並進入' + g.periodLabel(p) + '？')) return;
+    g.setPeriod(p, now()); wake(false); save(); render(); say(g.periodLabel() + '：計時 ' + S.fmtClock(g.clock.remaining(now())) + '，全隊犯規已清零。');
+  }
+  $('pp').addEventListener('click', function () { period(1); }); $('pm').addEventListener('click', function () { period(-1); });
+  function adjust(ms) {
+    var t = now(), r = g.clock.remaining(t) + ms; if (r < 0) r = 0; if (r > g.periodMs(g.period)) r = g.periodMs(g.period);
+    g.clock.set(r, t); if (r > 0) g.ended.game = false; save(); render();
+  }
+  $('m1').addEventListener('click', function () { adjust(-1000); }); $('a1').addEventListener('click', function () { adjust(1000); });
+  [0, 1].forEach(function (i) {
+    $('n' + i).value = g.names[i];
+    $('n' + i).addEventListener('input', function () { g.names[i] = this.value.trim() || (i ? '客隊' : '主隊'); save(); });
+  });
+  // Settings
+  function fillCfg() {
+    $('cfgLen').value = g.cfg.periodMin; $('cfgPer').value = g.cfg.periods; $('cfgOt').value = g.cfg.otMin;
+    $('cfgShot').value = g.cfg.shotOn ? g.cfg.shotFull : 0; $('cfgShort').value = g.cfg.shotShort; $('cfgBonus').value = g.cfg.bonusAt; $('cfgSound').checked = sound;
+  }
+  $('cfgSound').addEventListener('change', function () { sound = this.checked; try { localStorage.setItem(KEY + '.sound', sound ? '1' : '0'); } catch (e) {} });
+  $('apply').addEventListener('click', function () {
+    var len = Math.round(+$('cfgLen').value), ot = Math.round(+$('cfgOt').value), bonus = Math.round(+$('cfgBonus').value), shot = +$('cfgShot').value;
+    if (!(len >= 1 && len <= 20 && ot >= 1 && ot <= 10 && bonus >= 1 && bonus <= 15)) { say('每節 1–20 分鐘，延長賽 1–10 分鐘，罰球線犯規數 1–15。'); return; }
+    if ((g.score[0] || g.score[1] || g.running()) && !confirm('開始新比賽？比分將被清空。')) return;
+    var names = g.names.slice();
+    g = new S.Game({ periodMin: len, periods: +$('cfgPer').value, otMin: ot, shotFull: shot || 24, shotShort: +$('cfgShort').value, bonusAt: bonus, shotOn: shot > 0 });
+    g.names = names; wake(false); save(); render(); say('新比賽：' + (g.cfg.periods === 2 ? '上下半場' : '四節') + '，每' + (g.cfg.periods === 2 ? '半場 ' : '節 ') + len + ' 分鐘。');
+  });
+  function setFull(on) {
+    var sb = $('sb'); $('full').textContent = on ? '結束全螢幕' : '全螢幕';
+    if (on) {
+      var rf = sb.requestFullscreen || sb.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(sb); if (p && p.catch) p.catch(function () { sb.classList.add('full'); }); } catch (e) { sb.classList.add('full'); } } else sb.classList.add('full');
+      sb.dataset.full = '1';
+    } else {
+      sb.classList.remove('full'); delete sb.dataset.full;
+      if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!$('sb').dataset.full); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !$('sb').classList.contains('full')) { delete $('sb').dataset.full; $('full').textContent = '全螢幕'; } });
+  fillCfg(); render(); if (g.running()) { wake(true); loop(); }
+})();
+</script>
+</body></html>

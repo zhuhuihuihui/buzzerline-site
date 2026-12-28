@@ -1,0 +1,196 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>オンライン バスケ スコアボード：ゲームクロックとショットクロック</title>
+<meta name="description" content="ブラウザで使える無料のバスケ スコアボード。+1/+2/+3の得点、チームファウルとボーナス、クォーター、ゲームクロック、24/14ショットクロック、ブザー。">
+<meta name="apple-itunes-app" content="app-id=6847015451">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="オンライン バスケ スコアボード：ゲームクロックとショットクロック"><meta property="og:description" content="ブラウザで使える無料のバスケ スコアボード。+1/+2/+3の得点、チームファウルとボーナス、クォーター、ゲームクロック、24/14ショットクロック、ブザー。">
+<meta property="og:url" content="https://scottzhu.com/buzzerline-site/ja/online-basketball-scoreboard.html"><meta property="og:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="オンライン バスケ スコアボード：ゲームクロックとショットクロック">
+<meta name="twitter:description" content="ブラウザで使える無料のバスケ スコアボード。+1/+2/+3の得点、チームファウルとボーナス、クォーター、ゲームクロック、24/14ショットクロック、ブザー。"><meta name="twitter:image" content="https://scottzhu.com/buzzerline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/buzzerline-site/ja/online-basketball-scoreboard.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/buzzerline-site/de/online-basketball-scoreboard.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/buzzerline-site/es/online-basketball-scoreboard.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/buzzerline-site/fr/online-basketball-scoreboard.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/buzzerline-site/ja/online-basketball-scoreboard.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/buzzerline-site/ko/online-basketball-scoreboard.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/buzzerline-site/zh-hans/online-basketball-scoreboard.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/buzzerline-site/zh-hant/online-basketball-scoreboard.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css"><!--sz-head--><link rel="stylesheet" href="/assets/sz.css"><!--/sz-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "オンライン バスケットボール スコアボード", "url": "https://scottzhu.com/buzzerline-site/ja/online-basketball-scoreboard.html", "description": "無料のオンライン バスケットボール スコアボード。+1/+2/+3の得点、チームファウルとボーナス、クォーター、ゲームクロック、24/14ショットクロック、ブザーをブラウザで。", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要です。ブザーはWeb Audio APIを使用します。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "チームがボーナスになるのはいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "チームがボーナスになるのは、初期設定では相手チームがそのピリオドで5チームファウルに達したときで、Buzzerlineアプリと同じです。ボーナスはフリースローを打つチームの下に表示されます。リーグによって違うので、数は設定で変えられます。"}}, {"@type": "Question", "name": "ショットクロックにダッシュが表示されるのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "ショットクロックにダッシュが表示されるのは、ゲームクロックの残りがショットクロックより少ないときです。ショットクロックが0になる前にピリオドが終わるため、オフになります。設定でオフにした場合もオフになります。"}}, {"@type": "Question", "name": "クォーターの長さは変えられますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、クォーターの長さは変えられます。設定で、ピリオドの長さ（1〜20分）、クォーターかハーフか、延長の長さ、ショットクロック（24、30、35秒、リセットは14または20秒）、ボーナスになるファウル数を設定できます。"}}, {"@type": "Question", "name": "ページを再読み込みしても試合は残りますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、試合はこのブラウザに保存され、クロックはスタートした時刻から計算されるので、動いていたクロックも再読み込み後に正しい時間を示します。"}}, {"@type": "Question", "name": "iPhoneでブザーが聞こえないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhoneでブザーが聞こえない場合は、音量を上げて消音スイッチを確認してください。iPhoneでは消音スイッチでWebの音声がミュートされることがあります。ブラウザはタップの後でしか音を出せないので、先にどれかのボタンを一度タップしてください。"}}]}</script>
+</head><body class="sz" data-app="buzzerline"><!--sz-bar--><header class="sz-bar"><div class="sz-wrap"><a class="sz-brand" href="/"><span class="sz-mark">SZ</span>Scott Zhu</a><nav aria-label="Site"><a class="sz-hide" href="/apps.html">アプリ</a><a class="sz-hide" href="/apps.html#tools">無料ツール</a><a class="sz-cta" href="/#hello">お問い合わせ</a></nav></div></header><!--/sz-bar--><main>
+<nav><a href="./">Buzzerline</a><a href="online-basketball-scoreboard.html">オンライン スコアボード</a><a href="how-to-keep-score-basketball.html">スコアのつけ方</a><a href="../basketball-shot-clock-rules.html">ショットクロック</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>オンライン バスケットボール スコアボード</h1>
+<p>得点、ファウル、クォーター、ゲームクロック、ショットクロックをブザー付きでひとつの画面に。コートに向けてノートパソコンやタブレットに表示するか、スマートフォンから操作できます。</p>
+
+<section class="sb" id="sb" aria-label="バスケットボール スコアボード">
+<div class="clocks">
+<div style="flex:2"><button type="button" class="gclock" id="gc" aria-label="ゲームクロック。タップでスタートまたはストップ">10:00</button><span class="lab" style="text-align:center">ゲームクロック · タップまたはスペース</span></div>
+<div class="sclock" id="sc" role="timer" aria-label="ショットクロック">24<span class="lab">ショット</span></div>
+</div>
+<div class="ctl"><button type="button" class="pri" id="ss">スタート</button><button type="button" id="r24">ショット 24</button><button type="button" id="r14">ショット 14</button><button type="button" id="horn">ブザー</button></div>
+<div class="teams">
+<div class="team"><label class="lab" for="n0">チーム1の名前</label><input id="n0" value="ホーム" maxlength="16" autocomplete="off"><div class="pts" id="p0" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="得点を追加"><button type="button" data-t="0" data-n="1">+1</button><button type="button" data-t="0" data-n="2">+2</button><button type="button" data-t="0" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="0" data-n="-1" aria-label="チームファウルを1つ減らす">−</button><span class="fl" id="f0">ファウル 0</span><button type="button" data-f="0" data-n="1" aria-label="チームファウルを1つ追加">+</button></div>
+<span class="bonus" id="b0">ボーナス</span></div>
+<div class="team"><label class="lab" for="n1">チーム2の名前</label><input id="n1" value="アウェイ" maxlength="16" autocomplete="off"><div class="pts" id="p1" aria-live="polite">0</div>
+<div class="row" role="group" aria-label="得点を追加"><button type="button" data-t="1" data-n="1">+1</button><button type="button" data-t="1" data-n="2">+2</button><button type="button" data-t="1" data-n="3">+3</button></div>
+<div class="row"><button type="button" data-f="1" data-n="-1" aria-label="チームファウルを1つ減らす">−</button><span class="fl" id="f1">ファウル 0</span><button type="button" data-f="1" data-n="1" aria-label="チームファウルを1つ追加">+</button></div>
+<span class="bonus" id="b1">ボーナス</span></div>
+</div>
+<div class="ctl"><button type="button" id="pm" aria-label="前のピリオド">◀</button><span class="per" id="per" aria-live="polite">第1Q</span><button type="button" id="pp" aria-label="次のピリオド">▶</button><button type="button" id="undo">取り消し</button><button type="button" id="m1" aria-label="ゲームクロックを1秒戻す">−1s</button><button type="button" id="a1" aria-label="ゲームクロックを1秒進める">+1s</button><button type="button" id="full">全画面</button></div>
+<details><summary>設定</summary>
+<label for="cfgLen">ピリオドの長さ（分）<input type="number" id="cfgLen" min="1" max="20" step="1" value="10"></label>
+<label for="cfgPer">ピリオド<select id="cfgPer"><option value="4">4クォーター</option><option value="2">2ハーフ</option></select></label>
+<label for="cfgOt">延長（分）<input type="number" id="cfgOt" min="1" max="10" step="1" value="5"></label>
+<label for="cfgShot">ショットクロック<select id="cfgShot"><option value="24">24秒</option><option value="30">30秒</option><option value="35">35秒</option><option value="0">オフ</option></select></label>
+<label for="cfgShort">短いリセット<select id="cfgShort"><option value="14">14秒</option><option value="20">20秒</option></select></label>
+<label for="cfgBonus">ボーナスになるチームファウル数<input type="number" id="cfgBonus" min="1" max="15" step="1" value="5"></label>
+<label class="lab" style="display:block"><input type="checkbox" id="cfgSound" checked> ブザー音</label>
+<div class="ctl"><button type="button" class="pri" id="apply">この設定で新しい試合を始める</button></div>
+</details>
+<p class="status" id="live" aria-live="polite">クロックかスタートをタップすると両方のクロックが動きます。試合はこのブラウザに保存されます。</p>
+</section>
+
+<h2>スコアボードの使い方</h2>
+<ol><li>チーム名を入力します。リーグの形式が初期設定（10分クォーター、5分の延長、14リセット付きの24秒ショットクロック）と違う場合は、設定でピリオドの長さ、クォーターかハーフか、ショットクロックを変更します。</li>
+<li>ゲームクロックをタップするか、スタートまたはスペースキーを押してプレーをスタート・ストップします。ショットクロックも一緒に動いて止まります。</li>
+<li>チームが得点したら+1、+2、+3をタップします。違うチームに入れてしまったら、取り消しで最後の得点かファウルを戻せます。</li>
+<li>+でチームファウルを追加します。▶で次のピリオドに進むとファウルはリセットされます。</li>
+<li>ルールに応じて、ポゼッションが変わったらショット 24、オフェンスリバウンドやキックボールの後はショット 14でショットクロックをリセットします。<a href="../basketball-shot-clock-rules.html">ショットクロックのルール</a>（英語）をご覧ください。</li>
+<li>審判に求められたら−1sと+1sでゲームクロックを修正します。ブザーは交代やタイムアウト用の短い手動ブザーを鳴らします。</li></ol>
+<h2>数字の意味</h2>
+<p><strong>ゲームクロック</strong>は分と秒を表示し、残り1分になるとアリーナの時計と同じく10分の1秒まで表示します。0.0でブザーが鳴り、両方のクロックが止まります。<strong>ショットクロック</strong>は、ボールを持つチームがシュートするまでの残り秒数を数え、5秒未満では10分の1秒まで表示します。0になるとバイオレーションのブザーが鳴り、両方のクロックが止まります。ゲームクロックの残りがショットクロックより少ないと、ショットクロックはダッシュを表示し、そのピリオドの残りはオフになります。<strong>ファウル</strong>はそのピリオドのチームファウルです。相手チームがボーナスの数（初期設定は5）に達すると、チームの下に<strong>ボーナス</strong>が表示され、そのチームは以後のシュート以外のファウルでフリースローを打ちます。ピリオドは第1Qから第4Q（または第1ハーフと第2ハーフ）、その後は延長、延長2と続きます。</p>
+<p>クロックはスタートした時刻から計算されるので、タブがバックグラウンドにあっても、再読み込みしても正しいままです。テーブルでのルールは<a href="how-to-keep-score-basketball.html">バスケットボールの試合のスコアのつけ方</a>をご覧ください。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>チームがボーナスになるのはいつですか？</h3>
+<p>チームがボーナスになるのは、初期設定では相手チームがそのピリオドで5チームファウルに達したときで、Buzzerlineアプリと同じです。ボーナスはフリースローを打つチームの下に表示されます。リーグによって違うので、数は設定で変えられます。</p>
+<h3>ショットクロックにダッシュが表示されるのはなぜですか？</h3>
+<p>ショットクロックにダッシュが表示されるのは、ゲームクロックの残りがショットクロックより少ないときです。ショットクロックが0になる前にピリオドが終わるため、オフになります。設定でオフにした場合もオフになります。</p>
+<h3>クォーターの長さは変えられますか？</h3>
+<p>はい、クォーターの長さは変えられます。設定で、ピリオドの長さ（1〜20分）、クォーターかハーフか、延長の長さ、ショットクロック（24、30、35秒、リセットは14または20秒）、ボーナスになるファウル数を設定できます。</p>
+<h3>ページを再読み込みしても試合は残りますか？</h3>
+<p>はい、試合はこのブラウザに保存され、クロックはスタートした時刻から計算されるので、動いていたクロックも再読み込み後に正しい時間を示します。</p>
+<h3>iPhoneでブザーが聞こえないのはなぜですか？</h3>
+<p>iPhoneでブザーが聞こえない場合は、音量を上げて消音スイッチを確認してください。iPhoneでは消音スイッチでWebの音声がミュートされることがあります。ブラウザはタップの後でしか音を出せないので、先にどれかのボタンを一度タップしてください。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhone用のフル機能版</h2><p><strong>Buzzerline</strong>は、テーブルオフィシャル席のための無料のiPhone・iPad用スコアボードです。消音スイッチがオンでも鳴るブザー、チームごとのタイムアウト、ポゼッションアロー、チームカラー、横向きのアリーナ表示があり、アプリを閉じても試合は消えません。10分の固定クォーターと5分の延長を使います。買い切りのBuzzerline Proでは、24/14ショットクロック、AirPlayまたはケーブルによるテレビの全画面表示、スプレッドシートで書き出せるボックススコア付きの試合ログが加わります。広告なし、アカウント不要。</p><p><a class="btn" href="https://apps.apple.com/app/id6847015451?ct=web-buzzerline-ja">App StoreでBuzzerlineを入手</a></p></div>
+<p><a href="./">← バスケットボール スコアボードアプリ Buzzerline</a> · <a href="how-to-keep-score-basketball.html">スコアのつけ方</a> · <a href="../basketball-shot-clock-rules.html">ショットクロックのルール（英語）</a></p>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../online-basketball-scoreboard.html" hreflang="en" lang="en">English</a> · <a href="../de/online-basketball-scoreboard.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-basketball-scoreboard.html" hreflang="es" lang="es">Español</a> · <a href="../fr/online-basketball-scoreboard.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/online-basketball-scoreboard.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/online-basketball-scoreboard.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/online-basketball-scoreboard.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../scoreboard.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = window.Scoreboard, $ = function (id) { return document.getElementById(id); }, KEY = 'buzzerline.web.game';
+  var now = function () { return Date.now(); }, g = null, ctx = null, sound = true, raf = null, lock = null;
+  try { var j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && j.clock) g = S.Game.from(j); } catch (e) {}
+  if (!g) g = new S.Game();
+  try { sound = localStorage.getItem(KEY + '.sound') !== '0'; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(g)); } catch (e) {} }
+  function audio() {
+    var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+    if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); return ctx;
+  }
+  document.addEventListener('pointerdown', function () { if (sound) audio(); }, { once: true });
+  function horn(sec) {
+    if (!sound) return; var c = audio(); if (!c) return;
+    var t = c.currentTime, out = c.createGain(), lp = c.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 2200; out.gain.setValueAtTime(0, t);
+    out.gain.linearRampToValueAtTime(0.28, t + 0.02); out.gain.setValueAtTime(0.28, t + sec - 0.05); out.gain.linearRampToValueAtTime(0, t + sec);
+    lp.connect(out); out.connect(c.destination);
+    [233, 311, 466].forEach(function (f) { var o = c.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.connect(lp); o.start(t); o.stop(t + sec + 0.05); });
+  }
+  function wake(on) {
+    if (!('wakeLock' in navigator)) return;
+    if (on && !lock) navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }, function () {});
+    if (!on && lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && g.running()) wake(true); });
+  function say(m) { $('live').textContent = m; }
+  function render() {
+    var t = now(), ev = g.tick(t);
+    if (ev === 'game') { horn(1.2); wake(false); say(g.periodLabel() + '終了。▶で次のピリオドへ。'); save(); }
+    if (ev === 'shot') { horn(1.2); wake(false); say('ショットクロック バイオレーション。ショットクロックをリセットしてからスタートしてください。'); save(); }
+    var gr = g.clock.remaining(t), sr = g.shot.remaining(t), off = g.shotOff(t);
+    $('gc').textContent = S.fmtClock(gr);
+    $('gc').classList.toggle('run', g.running());
+    $('sc').firstChild.nodeValue = off ? '—' : S.fmtShot(sr);
+    $('sc').classList.toggle('off', off);
+    $('sc').setAttribute('aria-label', off ? 'ショットクロック オフ' : 'ショットクロック ' + S.fmtShot(sr));
+    $('ss').textContent = g.running() ? 'ストップ' : 'スタート';
+    for (var i = 0; i < 2; i++) {
+      $('p' + i).textContent = g.score[i];
+      $('f' + i).textContent = 'ファウル ' + g.fouls[i];
+      $('b' + i).classList.toggle('on', g.inBonus(i));
+    }
+    $('per').textContent = g.periodLabel();
+    $('pm').disabled = g.period <= 1; $('undo').disabled = !g.history.length;
+    if (raf) cancelAnimationFrame(raf);
+    raf = g.running() ? requestAnimationFrame(render) : null;
+  }
+  // rAF pauses in background tabs; this keeps the buzzer on time there too.
+  setInterval(function () { if (g.running()) render(); }, 250);
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function toggle() {
+    if (g.toggle(now())) { wake(true); say('クロック作動中。'); }
+    else if (g.clock.remaining(now()) <= 0) say('ピリオドが終了しました。▶で次のピリオドへ。');
+    else { wake(false); say('クロック停止：' + S.fmtClock(g.clock.remaining(now())) + '。'); }
+    save(); loop(); render();
+  }
+  $('gc').addEventListener('click', toggle); $('ss').addEventListener('click', toggle);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === ' ' && !/INPUT|SELECT|TEXTAREA|BUTTON|SUMMARY/.test(e.target.tagName)) { e.preventDefault(); toggle(); }
+    if (e.key === 'Escape' && $('sb').classList.contains('full')) setFull(false);
+  });
+  $('r24').addEventListener('click', function () { g.resetShot(true, now()); save(); render(); say('ショットクロック ' + g.cfg.shotFull + '。'); });
+  $('r14').addEventListener('click', function () { g.resetShot(false, now()); save(); render(); say('ショットクロック ' + g.cfg.shotShort + '。'); });
+  $('horn').addEventListener('click', function () { horn(0.4); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.t; g.add(t, +b.dataset.n); save(); render(); say(g.names[t] + ' +' + b.dataset.n + ', ' + g.score[0] + ' 対 ' + g.score[1] + '。'); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-f]'), function (b) {
+    b.addEventListener('click', function () { var t = +b.dataset.f; g.foul(t, +b.dataset.n); save(); render(); say(g.names[t] + ' チームファウル ' + g.fouls[t] + (g.inBonus(1 - t) ? '。' + g.names[1 - t] + 'がボーナス。' : '。')); });
+  });
+  $('undo').addEventListener('click', function () { var h = g.undo(); if (h) say('取り消し：' + g.names[h.team] + (h.t === 'score' ? 'の+' + h.n : 'のファウル変更') + '。'); save(); render(); });
+  function period(d) {
+    var p = g.period + d; if (p < 1) return;
+    if (g.running() && !confirm('クロックを止めて' + g.periodLabel(p) + 'に進みますか？')) return;
+    g.setPeriod(p, now()); wake(false); save(); render(); say(g.periodLabel() + '：クロック ' + S.fmtClock(g.clock.remaining(now())) + '、チームファウルをリセット。');
+  }
+  $('pp').addEventListener('click', function () { period(1); }); $('pm').addEventListener('click', function () { period(-1); });
+  function adjust(ms) {
+    var t = now(), r = g.clock.remaining(t) + ms; if (r < 0) r = 0; if (r > g.periodMs(g.period)) r = g.periodMs(g.period);
+    g.clock.set(r, t); if (r > 0) g.ended.game = false; save(); render();
+  }
+  $('m1').addEventListener('click', function () { adjust(-1000); }); $('a1').addEventListener('click', function () { adjust(1000); });
+  [0, 1].forEach(function (i) {
+    $('n' + i).value = g.names[i];
+    $('n' + i).addEventListener('input', function () { g.names[i] = this.value.trim() || (i ? 'アウェイ' : 'ホーム'); save(); });
+  });
+  // Settings
+  function fillCfg() {
+    $('cfgLen').value = g.cfg.periodMin; $('cfgPer').value = g.cfg.periods; $('cfgOt').value = g.cfg.otMin;
+    $('cfgShot').value = g.cfg.shotOn ? g.cfg.shotFull : 0; $('cfgShort').value = g.cfg.shotShort; $('cfgBonus').value = g.cfg.bonusAt; $('cfgSound').checked = sound;
+  }
+  $('cfgSound').addEventListener('change', function () { sound = this.checked; try { localStorage.setItem(KEY + '.sound', sound ? '1' : '0'); } catch (e) {} });
+  $('apply').addEventListener('click', function () {
+    var len = Math.round(+$('cfgLen').value), ot = Math.round(+$('cfgOt').value), bonus = Math.round(+$('cfgBonus').value), shot = +$('cfgShot').value;
+    if (!(len >= 1 && len <= 20 && ot >= 1 && ot <= 10 && bonus >= 1 && bonus <= 15)) { say('ピリオドは1〜20分、延長は1〜10分、ボーナスのファウル数は1〜15で設定してください。'); return; }
+    if ((g.score[0] || g.score[1] || g.running()) && !confirm('新しい試合を始めますか？スコアは消去されます。')) return;
+    var names = g.names.slice();
+    g = new S.Game({ periodMin: len, periods: +$('cfgPer').value, otMin: ot, shotFull: shot || 24, shotShort: +$('cfgShort').value, bonusAt: bonus, shotOn: shot > 0 });
+    g.names = names; wake(false); save(); render(); say('新しい試合：' + len + '分の' + (g.cfg.periods === 2 ? 'ハーフ' : 'クォーター') + '。');
+  });
+  function setFull(on) {
+    var sb = $('sb'); $('full').textContent = on ? '全画面を終了' : '全画面';
+    if (on) {
+      var rf = sb.requestFullscreen || sb.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(sb); if (p && p.catch) p.catch(function () { sb.classList.add('full'); }); } catch (e) { sb.classList.add('full'); } } else sb.classList.add('full');
+      sb.dataset.full = '1';
+    } else {
+      sb.classList.remove('full'); delete sb.dataset.full;
+      if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!$('sb').dataset.full); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !$('sb').classList.contains('full')) { delete $('sb').dataset.full; $('full').textContent = '全画面'; } });
+  fillCfg(); render(); if (g.running()) { wake(true); loop(); }
+})();
+</script>
+</body></html>

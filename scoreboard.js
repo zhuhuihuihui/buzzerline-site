@@ -13,11 +13,23 @@
   Timer.prototype.set = function (ms, now) { var r = this.running(); this.left = Math.max(0, ms); this.startedAt = r ? now : null; };
   Timer.from = function (o) { var t = new Timer(o.left); t.startedAt = o.startedAt; return t; };
 
+  // Translated pages: labels keyed by the English text, looked up by <html lang>; English is the fallback.
+  var LANG = (typeof document !== 'undefined' && document.documentElement.lang) || 'en';
+  /*L10N*/var STR = {
+    de: { Home: 'Heim', Away: 'Gast', OT: 'Verl.', 'OT{n}': 'Verl. {n}', 'H{n}': '{n}. Halbzeit', 'Q{n}': '{n}. Viertel' },
+    es: { Home: 'Local', Away: 'Visitante', OT: 'Prórroga', 'OT{n}': 'Prórroga {n}', 'H{n}': '{n}.ª parte', 'Q{n}': '{n}.º cuarto' },
+    fr: { Home: 'Domicile', Away: 'Extérieur', OT: 'Prol.', 'OT{n}': 'Prol. {n}', 'H{n}': 'MT{n}', 'Q{n}': 'QT{n}' },
+    ja: { Home: 'ホーム', Away: 'アウェイ', OT: '延長', 'OT{n}': '延長{n}', 'H{n}': '第{n}ハーフ', 'Q{n}': '第{n}Q' },
+    ko: { Home: '홈', Away: '원정', OT: '연장', 'OT{n}': '연장 {n}', 'H{n}': '{n}하프', 'Q{n}': '{n}쿼터' },
+    'zh-Hans': { Home: '主队', Away: '客队', OT: '加时', 'OT{n}': '加时{n}', 'H{n}': '第{n}半场', 'Q{n}': '第{n}节' },
+    'zh-Hant': { Home: '主隊', Away: '客隊', OT: '延長賽', 'OT{n}': '延長賽{n}', 'H{n}': '第{n}半場', 'Q{n}': '第{n}節' }
+  };/*/L10N*/
+  function tr(s, n) { var t = STR[LANG]; return ((t && t[s]) || s).replace('{n}', n); }
   var DEFAULTS = { periodMin: 10, periods: 4, otMin: 5, shotFull: 24, shotShort: 14, bonusAt: 5, shotOn: true };
 
   function Game(cfg) {
     this.cfg = {}; for (var k in DEFAULTS) this.cfg[k] = cfg && cfg[k] != null ? cfg[k] : DEFAULTS[k];
-    this.names = ['Home', 'Away'];
+    this.names = [tr('Home'), tr('Away')];
     this.score = [0, 0]; this.fouls = [0, 0]; this.period = 1;
     this.clock = new Timer(this.periodMs(1));
     this.shot = new Timer(this.cfg.shotFull * 1000);
@@ -27,8 +39,8 @@
   Game.prototype.periodMs = function (p) { return (p > this.cfg.periods ? this.cfg.otMin : this.cfg.periodMin) * 60000; };
   Game.prototype.periodLabel = function (p) {
     p = p || this.period;
-    if (p > this.cfg.periods) return p - this.cfg.periods === 1 ? 'OT' : 'OT' + (p - this.cfg.periods);
-    return (this.cfg.periods === 2 ? 'H' : 'Q') + p;
+    if (p > this.cfg.periods) return p - this.cfg.periods === 1 ? tr('OT') : tr('OT{n}', p - this.cfg.periods);
+    return tr(this.cfg.periods === 2 ? 'H{n}' : 'Q{n}', p);
   };
   Game.prototype.add = function (team, n) { this.score[team] += n; this.history.push({ t: 'score', team: team, n: n }); };
   Game.prototype.foul = function (team, n) {
